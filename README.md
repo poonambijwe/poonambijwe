@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**poonambijwe/poonambijwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/readme/hero.svg" width="860" alt="Poonam Bijwe, Full Stack Developer and AI Automation Specialist with 12+ years of experience">
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+&nbsp;
+
+<img src="assets/readme/h-skills.svg" width="860" alt="Technologies">
+
+<img src="assets/readme/skills.svg" width="860" alt="Skills">
+
+&nbsp;
+
+<div align="center">
+
+<img src="assets/readme/footer.svg" width="860" alt="Copyright 2026 Poonam Bijwe">
+
+</div>
