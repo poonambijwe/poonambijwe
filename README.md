@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="assets/readme/hero.svg" width="860" alt="Poonam Bijwe, Full Stack Developer and AI Automation Specialist with 12+ years of experience">
+<img src="hero.svg" width="860" alt="Poonam Bijwe, Full Stack Developer and AI Automation Specialist with 12+ years of experience">
 
 </div>
 
 &nbsp;
 
-<img src="assets/readme/h-skills.svg" width="860" alt="Technologies">
+<img src="h-skills.svg" width="860" alt="Technologies">
 
-<img src="assets/readme/skills.svg" width="860" alt="Skills">
+<img src="skills.svg" width="860" alt="Skills">
 
 &nbsp;
 
 <div align="center">
 
-<img src="assets/readme/footer.svg" width="860" alt="Copyright 2026 Poonam Bijwe">
+<img src="footer.svg" width="860" alt="Copyright 2026 Poonam Bijwe">
 
 </div>
