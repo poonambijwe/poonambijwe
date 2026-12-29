@@ -12,6 +12,8 @@
 
 &nbsp;
 
+<a href="mailto:bijwepoonam14@gmail.com"><img src="contact.svg" width="860" alt="Contact: bijwepoonam14@gmail.com"></a>
+
 <div align="center">
 
 <img src="footer.svg" width="860" alt="Copyright 2026 Poonam Bijwe">
